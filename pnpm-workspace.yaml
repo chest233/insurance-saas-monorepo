@@ -1,0 +1,5 @@
+packages:
+  - 'packages/shared/*'
+  - 'packages/ui/*'
+  - 'packages/apps/*'
+  - 'packages/configs/*'

@@ -1,0 +1,27 @@
+{
+  "name": "@insurance/mobile-b",
+  "version": "1.0.0", 
+  "description": "B端移动应用 - 面向代理人和机构的业务平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@insurance/mobile-ui": "workspace:*",
+    "@insurance/utils": "workspace:*",
+    "@insurance/types": "workspace:*",
+    "@insurance/theme": "workspace:*",
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "pinia": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^4.0.0",
+    "vue-tsc": "^1.0.0"
+  }
+}

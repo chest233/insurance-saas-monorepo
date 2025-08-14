@@ -1,0 +1,8 @@
+# 配置依赖隔离，避免Vue2和Vue3版本冲突
+public-hoist-pattern[]=*eslint*
+public-hoist-pattern[]=*prettier*
+public-hoist-pattern[]=*typescript*
+
+# 完全禁用依赖提升，让每个包使用独立的node_modules
+hoist=false
+shamefully-hoist=false

@@ -1,0 +1,16 @@
+{
+  "name": "insurance-fintech-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:mobile-c": "pnpm --filter @insurance/mobile-c dev",
+    "dev:mobile-b": "pnpm --filter @insurance/mobile-b dev", 
+    "dev:admin": "pnpm --filter @insurance/admin dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "type-check": "pnpm -r type-check"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
